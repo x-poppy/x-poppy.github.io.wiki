@@ -27,4 +27,12 @@ window.appConfig = {
 http://xxxx?xxxx=xxxx
 ```
 
+Below this the App Config Variables
+
+**Camel Case fro Variables naming**
+
+* `apiPrefix` fro the web api prefix
+ 
+
+
 
