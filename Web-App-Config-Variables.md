@@ -23,7 +23,8 @@ window.appConfig = {
 
 3. from the url query parameters
 
+```
 http://xxxx?xxxx=xxxx
-
+```
 
 
