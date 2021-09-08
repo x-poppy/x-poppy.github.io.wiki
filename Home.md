@@ -16,9 +16,12 @@ There're lots of admin application templates for front-end. But we need a common
 
 the down layer app will inherit from the parent app will permissions.
 
-![The app hierarchy structure](https://github.com/x-poppy/x-poppy.github.io/blob/main/assets/app-tree-sctruct.png?raw=true)
+![The `app` hierarchy structure](https://github.com/x-poppy/x-poppy.github.io/blob/main/assets/app-tree-sctruct.png?raw=true)
 
 ## Features
+
++ hight flexible customization for each level of `app`
++ support kinds of `page` and easy integrate it to `app` 
 
 
 
